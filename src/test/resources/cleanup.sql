@@ -1,0 +1,9 @@
+-- Clean up test data
+DELETE FROM rentals;
+DELETE FROM videos;
+DELETE FROM users;
+
+-- Reset auto-increment
+ALTER TABLE users ALTER COLUMN id RESTART WITH 1;
+ALTER TABLE videos ALTER COLUMN id RESTART WITH 1;
+ALTER TABLE rentals ALTER COLUMN id RESTART WITH 1;
